@@ -1,0 +1,4 @@
+flask==3.0.0
+pytest==8.3.2
+requests==2.32.3
+pytest-xdist==3.6.0  # We'll optimize later
